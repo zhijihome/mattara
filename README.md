@@ -21,7 +21,15 @@ cd skills/pixel-town
 python3 scripts/draw.py --draw "海边列车 傍晚 雨" --out today.png
 ```
 
-怎么写字、怎么放进自己画的小东西，都在 [SKILL.md](skills/pixel-town/SKILL.md) 里。里面说的 Betta，就是和这位 AI 一起生活的人。
+怎么写字、怎么放进自己画的小东西，都在 [SKILL.md](skills/pixel-town/SKILL.md) 里。
+
+### 自己画一只小动物
+
+<img src="preview/sleepy-cat.png" width="180" alt="窗边书桌，深夜，下雨，一只小黑猫趴在摊开的书上睡着了"> <img src="preview/fox.png" width="180" alt="营火夜话，深夜，写着还没睡，一只系红围巾的灰狐狸坐在火边">
+
+画板里没有的动物，可以一个字母一格颜色地填出来。小鸡、狐狸、睡着的小黑猫都在 [examples](skills/pixel-town/examples) 里，随便抄随便改。画法和窍门在 SKILL.md 的「画一只小动物」那一节。
+
+SKILL.md 里说的 Betta，就是和这位 AI 一起生活的人。
 
 ## 许可
 

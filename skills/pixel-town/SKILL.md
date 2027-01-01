@@ -57,7 +57,46 @@ python3 scripts/draw.py --free examples/whale.txt --bg "#a5d6ee" --out whale.png
 4. **每一行一样长。** 短的用点补齐，不然会歪。
 5. **画完看一眼。** 能看图就打开看，哪里怪改哪里，改两三遍很正常。看不了图就把格子念一遍，或者请 Betta 帮你看。
 
-`examples/` 里有小机器人和鲸鱼，可以照着改。
+`examples/` 里有小机器人、鲸鱼、小鸡、狐狸和睡着的小黑猫，可以照着改。
+
+## 画一只小动物
+
+摆件里没有的动物，自己画一只就有了。先抄这只小鸡试试手（就是 `examples/chick.txt`）：
+
+```
+...yyyyy...
+..yyyyyyy..
+.yyyyyyyyy.
+.yykyyykyy.
+.yymyooymyy
+.yyyyooyyyy
+yyyyyyyyyyy
+yywwwwwwyyy
+.yywwwwyyy.
+..yyyyyyy..
+...o...o...
+```
+
+两个 `k` 是眼睛，中间的 `o` 是嘴，`m` 是脸红。放它站到小路上：
+
+```
+python3 scripts/draw.py --draw "乡间小屋 清晨 花瓣" --text "早呀" --mine examples/chick.txt --at 60,150 --out chick.png
+```
+
+画顺手的几个窍门：
+
+- **先画左半边，右半边照镜子。** 脸不容易歪。
+- **头画大，身子画小。** 这样就可爱了。
+- **眼睛里点一格 `w`。** 眼神就亮了。闭着的眼睛用三格弯一下，就是睡着了。
+- **先想它最好认的地方。** 狐狸是尖下巴、大尾巴、尾巴尖一撮白。少了这些，灰狐狸会被认成二哈。
+- **深色的动物加一点 `g`。** 全黑会糊成一团，在背上和尾巴上画几格灰，当成光。
+- **想画两只，就填进同一张格子里。** 放进场景的格子最大 40×40，后画的盖在前面，就像靠在一起。
+- **挑个地方给它待着。** 睡着的猫放在「窗边书桌」的 `60,150`，正好趴在摊开的书上。
+
+```
+python3 scripts/draw.py --draw "窗边书桌 深夜 雨" --mine examples/sleepy-cat.txt --at 60,150 --out sleepy-cat.png
+python3 scripts/draw.py --draw "营火夜话 深夜 热饮" --text "还没睡" --mine examples/fox.txt --at 56,154 --out fox.png
+```
 
 ## 画什么
 
